@@ -1,0 +1,24 @@
+[
+  {
+    "requests": 1000,
+    "concurrency": 1,
+    "p50_ms": 1.557,
+    "p95_ms": 2.736,
+    "p99_ms": 3.34,
+    "mean_ms": 1.718,
+    "max_ms": 5.413,
+    "throughput_rps": 580.225,
+    "errors": 0
+  },
+  {
+    "requests": 1000,
+    "concurrency": 8,
+    "p50_ms": 9.254,
+    "p95_ms": 12.721,
+    "p99_ms": 14.532,
+    "mean_ms": 9.466,
+    "max_ms": 16.65,
+    "throughput_rps": 842.824,
+    "errors": 0
+  }
+]
